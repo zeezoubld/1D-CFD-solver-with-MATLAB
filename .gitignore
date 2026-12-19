@@ -1,0 +1,24 @@
+# MATLAB
+*.asv
+*.m~
+*.mat
+*.fig
+*.mex*
+*.slxc
+*.autosave
+slprj/
+
+# Exported local results
+results/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
