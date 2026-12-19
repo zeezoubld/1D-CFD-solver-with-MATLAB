@@ -1,0 +1,2 @@
+# 1D-CFD-solver-with-MATLAB
+1D CFD solver with MATLAB for UDS, CDS, HYBRID, QUICK, POWERLAW
